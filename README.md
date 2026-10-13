@@ -1,5 +1,23 @@
 # PDF Parsing Baseline (Docling)
 
+**Стек:** Python · Docling · PDF · Markdown
+
+## Что делает проект
+
+Преобразует документы в Markdown, приводит ссылки на изображения к единому формату и готовит архив результатов для хакатона.
+
+```mermaid
+flowchart LR
+    A[PDF] --> B[Docling]
+    B --> C[Текст и таблицы]
+    B --> D[Изображения]
+    C --> E[Постобработка]
+    D --> E
+    E --> F[Markdown и submission.zip]
+```
+
+[Обработка PDF](baseline/docling_baseline.py) · [Очистка текста](baseline/text_cleanup.py) · [Обработка таблиц](baseline/table_cleanup.py) · [Проверка и архив](baseline/evaluate_md.py)
+
 Baseline для хакатона: конвертация PDF -> Markdown с сохранением структуры документа.
 
 Решение использует [Docling](https://github.com/docling-project/docling) и добавляет постобработку под требования хакатона:
